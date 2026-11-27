@@ -1,0 +1,4 @@
+https://leetcode.com/problems/bank-account-summary-ii/
+
+# Write your MySQL query statement below
+select u.name, sum(amount) as balance from Users as u Inner Join Transactions as t ON u.account = t.account Group by u.account Having balance > 10000
